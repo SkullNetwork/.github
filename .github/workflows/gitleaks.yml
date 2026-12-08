@@ -1,0 +1,15 @@
+name: Gitleaks
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  gitleaks:
+    uses: SkullNetwork/templates/.github/workflows/gitleaks.yml@stable
